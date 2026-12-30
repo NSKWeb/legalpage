@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --slate-50: #f8fafc;
+  --slate-200: #e2e8f0;
+  --royal: #2563eb;
+  --ink: #0f172a;
+}
+
+@layer base {
+  * { border-color: var(--slate-200); }
+  html { color-scheme: light; }
+  html.dark { color-scheme: dark; }
+  body {
+    font-family: "Inter", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    background: var(--slate-50);
+    color: var(--ink);
+  }
+  ::selection { background: rgba(37, 99, 235, 0.25); color: var(--ink); }
+  :focus-visible { outline: 2px solid var(--royal); outline-offset: 2px; }
+}
+
+.font-heading, .font-display { font-family: "Inter", system-ui, sans-serif; }
+.font-mono-doc { font-family: "IBM Plex Mono", ui-monospace, monospace; }
+
+/* document sheet: crisp slate edge, soft lift */
+.paper-sheet {
+  background: #ffffff;
+  border: 1px solid var(--slate-200);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05), 0 24px 48px -24px rgba(15, 23, 42, 0.22);
+}
+
+/* double rule used on document headers */
+.doc-rule {
+  border-top: 3px double #0f172a;
+  position: relative;
+}
+.doc-rule::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; top: 4px;
+  border-top: 1px solid rgba(37, 99, 235, 0.45);
+}
+
+/* ruled writing lines inside the hero paper mock */
+.ruled-lines {
+  background-image: repeating-linear-gradient(to bottom, transparent 0 23px, rgba(15,23,42,0.07) 23px 24px);
+}
+
+/* button sheen sweep */
+.btn-sheen { position: relative; overflow: hidden; }
+.btn-sheen::before {
+  content: "";
+  position: absolute; inset: 0;
+  background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,0.35) 50%, transparent 70%);
+  transform: translateX(-120%);
+  transition: transform 0.7s ease;
+  pointer-events: none;
+}
+.btn-sheen:hover::before { transform: translateX(120%); }
+
+/* stamp that lands on the hero document */
+@keyframes stamp-in {
+  0% { opacity: 0; transform: scale(1.6) rotate(-14deg); }
+  60% { opacity: 1; transform: scale(0.96) rotate(-8deg); }
+  100% { opacity: 1; transform: scale(1) rotate(-8deg); }
+}
+.stamp-in { animation: stamp-in 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.9s both; }
+
+/* gentle float for the stacked sheets */
+@keyframes sheet-drift {
+  0%, 100% { transform: translateY(0) rotate(var(--tilt, 0deg)); }
+  50% { transform: translateY(-6px) rotate(var(--tilt, 0deg)); }
+}
+.sheet-drift { animation: sheet-drift 7s ease-in-out infinite; }
+
+/* ---- dark mode: page AND document go deep slate ---- */
+html.dark body {
+  background: #020617;
+  color: #f8fafc;
+}
+html.dark ::selection { background: rgba(96, 165, 250, 0.4); color: #020617; }
+html.dark .paper-sheet {
+  background: #0f172a;
+  border-color: #1e293b;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.4), 0 30px 60px -24px rgba(0,0,0,0.7);
+}
+html.dark .doc-rule { border-top-color: #e2e8f0; }
+html.dark .doc-rule::after { border-top-color: rgba(96, 165, 250, 0.55); }
+html.dark .ruled-lines {
+  background-image: repeating-linear-gradient(to bottom, transparent 0 23px, rgba(226,232,240,0.08) 23px 24px);
+}
+html.dark .legal-doc-footer { border-top-color: #1e293b; }
+
+/* Legal pages: clean print output for the PDF export */
+@page { margin: 16mm 14mm; }
+@media print {
+  body { background: #fff !important; }
+  header.site-header, footer.site-footer, .no-print { display: none !important; }
+  .legal-print {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
+    background: #fff !important;
+  }
+  .legal-print .legal-doc-footer { display: none; }
+  .legal-doc h2 { break-after: avoid; }
+  .legal-doc section { break-inside: avoid-page; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
