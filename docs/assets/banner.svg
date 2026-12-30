@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">LegalPage Generator — documentation banner</title>
+  <desc id="desc">Navy and cobalt editorial banner with a document and shield illustration, twelve templates and browser-based exports.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080f21"/><stop offset="1" stop-color="#122a50"/></linearGradient>
+    <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#60a5fa"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#3178f1" stop-opacity=".28"/><stop offset="1" stop-color="#3178f1" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#8aa6d0" stroke-opacity=".10"/></pattern>
+  </defs>
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="28" fill="url(#grid)"/>
+  <ellipse cx="943" cy="188" rx="300" ry="216" fill="url(#glow)"/>
+  <rect x="1" y="1" width="1198" height="418" rx="27" fill="none" stroke="#36557d"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="62" y="54" width="43" height="43" rx="10" fill="#2563eb"/>
+    <path d="M83.5 63v4M73 67h21M76 67v9a7.5 7.5 0 0015 0v-9M73 89h21" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+    <text x="120" y="82" fill="#b8c9e8" font-size="19" font-weight="700" letter-spacing="2.4">NSKWEB / LEGAL TOOLS</text>
+    <text x="62" y="161" fill="#f8fafc" font-size="60" font-weight="700" letter-spacing="-2">Legal<tspan fill="#60a5fa">Page</tspan></text>
+    <text x="62" y="224" fill="#f8fafc" font-size="60" font-weight="700" letter-spacing="-2">Generator</text>
+    <path d="M65 242H325" stroke="#3b82f6" stroke-width="4" stroke-linecap="round"/>
+    <text x="63" y="280" fill="#c1cfe6" font-size="23">Draft, preview and export your website's legal pages.</text>
+    <text x="63" y="311" fill="#94a9cb" font-size="19">A private-by-design, browser-based document toolkit.</text>
+    <rect x="62" y="344" width="165" height="36" rx="18" fill="#192d4e" stroke="#345383"/>
+    <circle cx="82" cy="362" r="5" fill="#60a5fa"/><text x="96" y="368" fill="#dbeafe" font-size="15" font-weight="700">12 templates</text>
+    <rect x="239" y="344" width="174" height="36" rx="18" fill="#192d4e" stroke="#345383"/>
+    <path d="M256 357h9v10h-9zM258 357v-3a2.5 2.5 0 015 0v3" fill="none" stroke="#60a5fa" stroke-width="1.7" stroke-linecap="round"/>
+    <text x="274" y="368" fill="#dbeafe" font-size="15" font-weight="700">Client-side</text>
+    <rect x="425" y="344" width="175" height="36" rx="18" fill="#192d4e" stroke="#345383"/>
+    <path d="M445 355v10m-4-4 4 4 4-4m-6 8h5" stroke="#60a5fa" stroke-width="1.8" fill="none" stroke-linecap="round"/><text x="459" y="368" fill="#dbeafe" font-size="15" font-weight="700">3 export formats</text>
+    <g transform="translate(747 50)">
+      <rect x="37" y="11" width="299" height="309" rx="12" fill="#223b64" stroke="#4875ad" transform="rotate(9 186 165)"/>
+      <rect x="25" y="18" width="299" height="309" rx="12" fill="#112644" stroke="#5c91d7" transform="rotate(-6 175 173)"/>
+      <rect x="32" y="25" width="299" height="309" rx="12" fill="#f1f5f9"/>
+      <rect x="55" y="49" width="253" height="5" rx="2.5" fill="#2563eb"/>
+      <text x="55" y="84" font-size="12" font-weight="700" letter-spacing="1.8" fill="#2563eb">01 · WEBSITE DOCUMENT</text>
+      <text x="55" y="119" font-size="25" font-weight="700" fill="#0f172a">Privacy Policy</text>
+      <text x="55" y="141" font-size="12" fill="#64748b">Effective date · Your website</text>
+      <path d="M55 156h250" stroke="#d1dbe7"/>
+      <text x="55" y="181" font-size="15" font-weight="700" fill="#1e293b">Information we collect</text>
+      <path d="M55 197h210M55 211h237M55 225h156" stroke="#bdc9d8" stroke-width="5" stroke-linecap="round"/>
+      <text x="55" y="254" font-size="15" font-weight="700" fill="#1e293b">How we use information</text>
+      <path d="M55 269h224M55 283h185M55 297h128" stroke="#bdc9d8" stroke-width="5" stroke-linecap="round"/>
+      <g transform="translate(256 223)">
+        <circle cx="37" cy="37" r="53" fill="#0f172a" stroke="#60a5fa" stroke-width="4"/>
+        <path d="M37 10 60 19v21c0 14-13 23-23 29-10-6-23-15-23-29V19z" fill="url(#blue)"/>
+        <path d="m26 38 8 8 15-17" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+  </g>
+</svg>

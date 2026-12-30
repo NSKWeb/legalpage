@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">LegalPage application architecture</title>
+  <desc id="desc">Browser-only architecture: choose a template, update React state, build twelve legal documents, preview, then export HTML, text or PDF using browser APIs.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1529"/><stop offset="1" stop-color="#172b47"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#60a5fa"/></marker></defs>
+  <rect width="1200" height="420" rx="24" fill="url(#bg)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="36" y="46" fill="#60a5fa" font-size="14" font-weight="700" letter-spacing="2.5">CLIENT-SIDE ARCHITECTURE</text>
+    <text x="36" y="83" fill="#f8fafc" font-size="31" font-weight="700">From site details to downloadable documents</text>
+    <rect x="30" y="112" width="1140" height="255" rx="18" fill="#0c162b" stroke="#51719d" stroke-dasharray="6 6"/>
+    <rect x="48" y="101" width="206" height="25" rx="12" fill="#1e3a64"/>
+    <text x="59" y="118" fill="#dbeafe" font-size="13" font-weight="700" letter-spacing="1">USER'S BROWSER</text>
+    <g>
+      <rect x="55" y="157" width="243" height="158" rx="14" fill="#162841" stroke="#3f5b7e"/>
+      <text x="73" y="185" fill="#60a5fa" font-size="13" font-weight="700">01 / INPUT</text>
+      <text x="73" y="216" fill="#f8fafc" font-size="22" font-weight="700">Template &amp; form</text>
+      <text x="73" y="243" fill="#b2c6df" font-size="15">Pick a legal page</text>
+      <text x="73" y="266" fill="#b2c6df" font-size="15">Fill site-specific details</text>
+      <text x="73" y="291" fill="#7ca8dd" font-size="13" font-weight="700">Generator.tsx / React state</text>
+      <path d="M299 235h32" fill="none" stroke="#60a5fa" stroke-width="2.5" marker-end="url(#arrow)"/>
+      <rect x="337" y="157" width="243" height="158" rx="14" fill="#162841" stroke="#3f5b7e"/>
+      <text x="355" y="185" fill="#60a5fa" font-size="13" font-weight="700">02 / ENGINE</text>
+      <text x="355" y="216" fill="#f8fafc" font-size="22" font-weight="700">Build documents</text>
+      <text x="355" y="243" fill="#b2c6df" font-size="15">Typed template data</text>
+      <text x="355" y="266" fill="#b2c6df" font-size="15">12 structured documents</text>
+      <text x="355" y="291" fill="#7ca8dd" font-size="13" font-weight="700">legalContent.ts</text>
+      <path d="M581 235h32" fill="none" stroke="#60a5fa" stroke-width="2.5" marker-end="url(#arrow)"/>
+      <rect x="619" y="157" width="243" height="158" rx="14" fill="#162841" stroke="#3f5b7e"/>
+      <text x="637" y="185" fill="#60a5fa" font-size="13" font-weight="700">03 / PREVIEW</text>
+      <text x="637" y="216" fill="#f8fafc" font-size="22" font-weight="700">Live render</text>
+      <text x="637" y="243" fill="#b2c6df" font-size="15">Preview structured sections</text>
+      <text x="637" y="266" fill="#b2c6df" font-size="15">Light and dark mode</text>
+      <text x="637" y="291" fill="#7ca8dd" font-size="13" font-weight="700">LegalDocView.tsx</text>
+      <path d="M863 235h32" fill="none" stroke="#60a5fa" stroke-width="2.5" marker-end="url(#arrow)"/>
+      <rect x="901" y="157" width="243" height="158" rx="14" fill="#17335a" stroke="#60a5fa"/>
+      <text x="919" y="185" fill="#93c5fd" font-size="13" font-weight="700">04 / EXPORT</text>
+      <text x="919" y="216" fill="#f8fafc" font-size="22" font-weight="700">Save locally</text>
+      <text x="919" y="243" fill="#dbeafe" font-size="15">HTML / plain text</text>
+      <text x="919" y="266" fill="#dbeafe" font-size="15">PDF via print dialog</text>
+      <text x="919" y="291" fill="#93c5fd" font-size="13" font-weight="700">Blob / window.print()</text>
+    </g>
+    <circle cx="57" cy="344" r="5" fill="#50d8ad"/>
+    <text x="70" y="349" fill="#d1fae5" font-size="14" font-weight="700">Form values stay in React state. No API, account or database is needed for document generation.</text>
+    <text x="34" y="397" fill="#a2b5d3" font-size="15">Static SPA  ·  Vite build  ·  Same template module powers sample legal pages</text>
+  </g>
+</svg>

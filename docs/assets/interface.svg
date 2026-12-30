@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">LegalPage generator interface illustration</title>
+  <desc id="desc">An illustrative, non-screenshot overview of the two-column generator interface with form fields on the left, live policy preview on the right and HTML, text and PDF export options.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#dbeafe"/><stop offset="1" stop-color="#cbd5e1"/></linearGradient></defs>
+  <rect width="1200" height="680" rx="24" fill="url(#bg)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="43" y="33" width="1114" height="610" rx="18" fill="#f8fafc" stroke="#a9bfdc" stroke-width="2"/>
+    <path d="M61 34h1078a17 17 0 0117 17v25H44V51a17 17 0 0117-17z" fill="#0f172a"/>
+    <circle cx="68" cy="55" r="5" fill="#fca5a5"/><circle cx="85" cy="55" r="5" fill="#fde68a"/><circle cx="102" cy="55" r="5" fill="#86efac"/>
+    <rect x="422" y="44" width="356" height="22" rx="11" fill="#253651"/>
+    <text x="600" y="59" font-size="12" text-anchor="middle" fill="#bfdbfe">LegalPage Generator — interface illustration</text>
+    <rect x="44" y="76" width="1112" height="59" fill="#fff"/>
+    <rect x="67" y="88" width="34" height="34" rx="8" fill="#0f172a"/>
+    <path d="M84 95v3M76 98h16M78 98v7a6 6 0 0012 0v-7M76 115h16" fill="none" stroke="#60a5fa" stroke-width="2.1" stroke-linecap="round"/>
+    <text x="112" y="111" fill="#0f172a" font-size="19" font-weight="700">Legal<tspan fill="#2563eb">Page</tspan> Generator</text>
+    <text x="755" y="111" fill="#64748b" font-size="14">Generator</text><text x="843" y="111" fill="#64748b" font-size="14">What's included</text>
+    <rect x="974" y="87" width="160" height="35" rx="18" fill="#0f172a"/><text x="1054" y="110" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">Generate now</text>
+    <path d="M44 135h1112" stroke="#e2e8f0"/>
+    <text x="77" y="171" fill="#2563eb" font-size="12" font-weight="700" letter-spacing="1.8">STEP 2 OF 2 — ENTER YOUR DETAILS</text>
+    <text x="77" y="207" fill="#0f172a" font-size="29" font-weight="700">Pick a page. Fill its details. Publish it.</text>
+    <rect x="76" y="232" width="373" height="378" rx="14" fill="#fff" stroke="#dbe3ee"/>
+    <text x="97" y="261" font-size="13" font-weight="700" fill="#2563eb">← Choose a different page</text>
+    <text x="97" y="292" font-size="19" font-weight="700" fill="#0f172a">Details this page needs</text>
+    <text x="97" y="325" font-size="13" font-weight="700" fill="#334155">Site name</text>
+    <rect x="97" y="334" width="331" height="34" rx="7" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="109" y="356" font-size="13" fill="#475569">Example Website</text>
+    <text x="97" y="390" font-size="13" font-weight="700" fill="#334155">Website URL</text>
+    <rect x="97" y="399" width="331" height="34" rx="7" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="109" y="421" font-size="13" fill="#475569">https://example.com</text>
+    <text x="97" y="455" font-size="13" font-weight="700" fill="#334155">Contact email</text>
+    <rect x="97" y="464" width="331" height="34" rx="7" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="109" y="486" font-size="13" fill="#475569">contact@example.com</text>
+    <rect x="97" y="522" width="331" height="42" rx="9" fill="#0f172a"/>
+    <text x="262" y="548" font-size="14" text-anchor="middle" font-weight="700" fill="#fff">Generate page</text>
+    <text x="97" y="590" font-size="12" fill="#64748b">Form data stays in your browser tab.</text>
+    <text x="474" y="254" fill="#2563eb" font-size="12" font-weight="700" letter-spacing="1.3">LIVE PREVIEW</text>
+    <g font-size="12" font-weight="700" text-anchor="middle">
+      <rect x="824" y="234" width="85" height="30" rx="15" fill="#fff" stroke="#cbd5e1"/><text x="866.5" y="253" fill="#334155">HTML</text>
+      <rect x="918" y="234" width="80" height="30" rx="15" fill="#fff" stroke="#cbd5e1"/><text x="958" y="253" fill="#334155">Text</text>
+      <rect x="1007" y="234" width="109" height="30" rx="15" fill="#2563eb"/><text x="1061.5" y="253" fill="#fff">PDF / Print</text>
+    </g>
+    <rect x="474" y="277" width="642" height="333" rx="9" fill="#fff" stroke="#cbd5e1"/>
+    <path d="M505 305h580" stroke="#0f172a" stroke-width="3"/><path d="M505 310h580" stroke="#93c5fd"/>
+    <text x="505" y="338" font-size="12" fill="#2563eb" font-weight="700" letter-spacing="1.5">01 · EXAMPLE WEBSITE</text>
+    <text x="505" y="375" font-size="32" fill="#0f172a" font-weight="700">Privacy Policy</text>
+    <text x="505" y="398" font-size="13" fill="#64748b">Effective date · example.com</text>
+    <path d="M505 416h580" stroke="#e2e8f0"/>
+    <text x="505" y="448" font-size="18" fill="#1e293b" font-weight="700">01  Information we collect</text>
+    <path d="M505 466h529M505 480h547M505 494h390" stroke="#dbe3ee" stroke-width="5" stroke-linecap="round"/>
+    <text x="505" y="532" font-size="18" fill="#1e293b" font-weight="700">02  How we use information</text>
+    <path d="M505 550h520M505 564h545M505 578h332" stroke="#dbe3ee" stroke-width="5" stroke-linecap="round"/>
+    <text x="600" y="664" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">Illustrated product overview • not a live screenshot</text>
+  </g>
+</svg>
